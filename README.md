@@ -16,14 +16,6 @@ Ear Candy is an Electron-based desktop application for music producers that gene
 - 🔐 Supabase authentication
 - 🖥️ Cross-platform support (macOS & Windows)
 
-## Tech Stack
-
-- **Frontend**: Electron.js with vanilla JavaScript
-- **Backend**: Python FastAPI
-- **AI Service**: Suno AI API
-- **Authentication**: Supabase Auth
-- **Payments**: Stripe
-
 ## Installation
 
 ### Download

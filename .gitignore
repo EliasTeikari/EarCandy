@@ -1,0 +1,53 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+.electron-builder-cache/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Build artifacts (keep only the final DMG)
+V5/FONO/frontend/dist/*.blockmap
+V5/FONO/frontend/dist/*.zip
+V5/FONO/frontend/dist/mac/
+V5/FONO/frontend/dist/mac-arm64/
+
+# Old versions
+V2/
+V3_Lalal_Backend/
+V4_Karl_Backend_Working/
+FONO/
